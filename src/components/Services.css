@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container-fluid {
+  min-height: 100vh;
+  background: #403945;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+    url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1920&auto=format&fit=crophttps://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1920&auto=format&fit=crophttps://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1920&auto=format&fit=crophttps://images.unsplash.com/photo-1501084817091-a4f3d1d19e07?q=80&w=1920&auto=format&fit=crophttps://images.unsplash.com/photo-1501084817091-a4f3d1d19e07?q=80&w=1920&auto=format&fit=crophttps://images.unsplash.com/photo-1501084817091-a4f3d1d19e07?q=80&w=1920&auto=format&fit=crop");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  padding: 12px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.card {
+  background: #15204a;
+  background: linear-gradient(90deg, #15204a, #442e16);
+  border-radius: 20px;
+  cursor: pointer;
+  transform: perspective(800px) rotateX(10deg) scale(0.9);
+  box-shadow: 0px 25px 50px rgba(100, 120, 150, 0.3),
+    inset 0 -4px 10px rgba(255, 255, 255, 0.6);
+  transition: transform 0.5s ease, box-shadow 0.6s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 30px 30px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+.card:focus {
+  box-shadow: 0 0 0 0.2rem rgba(7, 7, 7, 0.5);
+}
+.card-text {
+  color: #ffffff;
+}
+.card-title {
+  color: #f8f8f5;
+  text-shadow: #15204a;
+  font-weight: bolder;
+  text-align: center;
+  /* text-decoration: underline; */
+}
+.original {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 1rem;
+}
+.discount {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #2575fc;
+  margin-top: 0.3rem;
+}
+.discount-badge {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: white;
+  padding: 0.25rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-left: 0.5rem;
+}
+#button {
+  border: 1px solid;
+}
+
+.button-group {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: auto;
+}
+
+.btn-buy {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  border: none;
+  color: white;
+  font-weight: 600;
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.btn-buy:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(142, 167, 51, 0.3);
+}
+
+.btn-cart {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border: none;
+  color: white;
+  font-weight: 600;
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.btn-cart:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(37, 117, 252, 0.3);
+}
